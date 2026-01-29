@@ -1,0 +1,353 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+body{
+    font-family: monospace;
+}
+.head{
+    margin-top:50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap:30px;
+   
+
+}
+
+.container-element-two{
+    position: relative;
+    text-align: center;
+
+}
+.fa-magnifying-glass {
+    position: absolute;
+    top: 10px;
+    right: 30px;
+
+    font-size: 16px;
+
+    border: 2px solid #f5a319;
+    border-radius: 50%;
+    background-color: #f5a319;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+
+.container-element-two input{
+    width:700px;
+    border: 2px solid black;
+    border-radius:40px ;
+    height: 60px;
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.buttons button{
+    border: 2px solid #333; 
+    border-radius: 8px;      
+    padding: 10px 20px;
+    color: white;
+    font-size: 16px;;
+
+}
+.buttons .up {
+  background-color: #4CAF50;
+  transition: all 0.3s ease;
+}
+
+.buttons .in {
+  background-color: #007BFF;
+  transition: all 0.3s ease;
+}
+
+/* shared hover effect */
+.buttons .up:hover,
+.buttons .in:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+  filter: brightness(1.1);
+}
+
+/* click effect */
+.buttons .up:active,
+.buttons .in:active {
+  transform: translateY(-2px) scale(1);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.lower-head{
+    margin-top:80px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+    gap:100px;
+    border: 2px solid gold;
+    border-radius: 10px;
+}
+.cont-one,.cont-two,.cont-three,.cont-four{
+    margin:20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:4px;
+}
+.cont-one a,
+.cont-two a,
+.cont-three a,
+.cont-four a {
+  text-decoration: none;
+  font-size: 16px;
+  color: #6e747e;
+  line-height: 24px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+
+.cont-one a:hover,
+.cont-two a:hover,
+.cont-three a:hover,
+.cont-four a:hover {
+  color: gold;
+  transform: translateY(-2px);
+}
+.blog-message{
+    margin: 40px;
+    padding: 40px;
+}
+.blog-message h3{
+    font-size: 48px;
+    line-height: 48px;
+    font-weight: 400;
+}
+.blog-cont{
+    margin: 30px;
+ display: grid;
+ grid-template-columns: repeat(3,1fr);   
+ grid-template-rows: repeat(2,1fr);
+ gap:25px;
+ width: 100%;
+ height: 110vh;
+ row-gap: 30px;
+}
+.blogs {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 510px;
+  border: 3px solid black;
+  border-radius: 10px;
+  box-shadow: 8px 8px 16px #b8b8b8, -8px -8px 16px #ffffff;
+
+  height: auto;   /* allow the box to grow */
+}
+
+.blogs  p{
+    color: #ecaf77;
+}
+.blogs img{
+  width: 100%;
+  margin: 0;
+  height: 60%;
+  object-fit: cover;
+
+}
+.foot-cont{
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    GAP:40px;
+    height:200px;
+    background-color: #6e747e;
+
+}
+.footer{
+    padding: 100px;;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: row;
+    gap:300px;
+
+}
+.info,.explore,.link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap:10px;
+}
+.phone,.email,.location,.faqs,.contact,.blog,.face,.tele,.insta{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap:8px;
+    
+}
+.info:hover,.explore:hover,.link:hover{opacity:.9;}
+
+.phone:hover,.email:hover,.location:hover{color:#fff;opacity:.85;}
+
+.faqs:hover,.contact:hover,.blog:hover{color:#ffd369;opacity:1;}
+
+.face:hover{color:#1877f2;opacity:1;}
+.tele:hover{color:#229ed9;opacity:1;}
+.insta:hover{color:#e1306c;opacity:1;}
+@media (max-width: 769px) {
+    .head {
+        margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-areas:
+      "one three four up in"
+      "two two two two two";
+    gap: 5px;
+  }
+
+  .container-element-one {
+    grid-area: one;
+    min-width: 50px;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .container-element-two {
+    grid-area: two;
+    padding: 8px;
+    width: 490px;
+    margin: 10px;
+  }
+
+  .container-element-three {
+    grid-area: three;
+    min-width: 50px;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .container-element-four {
+    grid-area: four;
+    min-width: 50px;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .up {
+    grid-area: up;
+    min-width: 30%;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .in {
+    grid-area: in;
+    min-width: 30%;
+    padding: 6px;
+    text-align: center;
+  }
+
+  .buttons {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    width: 200px;
+  }
+  .lower-head {
+    gap: 20px;
+  }
+
+  .cont-one,
+  .cont-two,
+  .cont-three,
+  .cont-four {
+    flex: 0 0 auto;     /* 2 per row */
+    
+  }
+  .blog-cont {
+  margin: 30px;
+  display: grid;
+  grid-template-columns: 1fr; /* ONE COLUMN for mobile */
+  gap: 25px;
+  width: 100%;
+  height: auto;
+}
+.blogs {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  
+  width: 100%;       /* responsive width */
+  max-width: 510px;  /* maximum width on larger screens */
+
+  border: 3px solid black;
+  border-radius: 10px;
+  box-shadow: 8px 8px 16px #b8b8b8, -8px -8px 16px #ffffff;
+
+  height: auto;
+}
+
+
+  .cont-one a,
+  .cont-two a,
+  .cont-three a,
+  .cont-four a {
+    font-size: 14px;
+  }
+  .footer {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: auto;
+    overflow: visible;
+  }
+
+  .footer .phone,
+  .footer .email,
+  .footer .location,
+  .footer .faqs,
+  .footer .contact,
+  .footer .blog,
+  .footer .face,
+  .footer .tele,
+  .footer .insta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .footer i {
+    font-size: 18px;
+    min-width: 22px;
+    flex-shrink: 0;   
+    line-height: 1;
+    text-align: center;
+  }
+
+  .footer p {
+    margin: 0;
+  }
+
+}
+
+
